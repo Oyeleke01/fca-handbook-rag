@@ -1,0 +1,445 @@
+[
+  {
+    "q": 1,
+    "question": "What must a firm do to counter the risk that it could be used to further financial crime?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": false,
+    "invalid_citations": [],
+    "answer": "A firm must take steps to defend itself against financial crime, but a variety of approaches is possible. [FCG 2.1.3] \n* The firm must ensure that its policies, procedures and risk framework are tailored and appropriate to the nature of its business. [FCG 8.1.9] \n*  Options available to firms to counter the risk of being used to further financial crime by its clients and/or employees could include: carrying out enhanced due diligence on a client and enhanced monitoring of a client\u2019s or employee\u2019s trading activity. [FCG 8.2.4]\n* Options available to firms to counter the risk of being used to further financial crime by its clients and/or employees could include: restricting the client\u2019s access to particular markets or instruments. [FCG 8.2.4]\n* Options available to firms to counter the risk of being used to further financial crime by its clients and/or employees could include: restricting services provided to the client (eg direct market access). [FCG 8.2.4]\n* Options available to firms to counter the risk of being used to further financial crime by its clients and/or employees could include: restricting the amount of leverage the firm is willing to provide to the client. [FCG 8.2.4]\n* Options available to firms to counter the risk of being used to further financial crime by its clients and/or employees could include: taking disciplinary action against an employee. [FCG 8.2.4]\n* Options available to firms to counter the risk of being used to further financial crime by its clients and/or employees could include: ultimately terminating the client or employee relationship. [FCG 8.2.4]",
+    "sources": [
+      "FCG 8.1.9",
+      "FCG 2.1.3",
+      "FCG 4.1.2",
+      "FCG 8.1.6",
+      "FCG 8.2.4"
+    ]
+  },
+  {
+    "q": 2,
+    "question": "Who is responsible for a firm's financial crime systems and controls?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm must allocate to a director or senior manager (who may also be the money laundering reporting officer) overall responsibility within the firm for the establishment and maintenance of effective anti- money laundering systems and controls. [SYSC 6.3.8] \n\n* A firm may not allocate overall responsibility under (1) to a person who is approved to perform the other overall responsibility function. [SYSC 6.3.8] \n* A firm must allocate to a director or senior manager (who may also be the money laundering reporting officer) overall responsibility within the firm for the establishment and maintenance of effective anti- money laundering systems and controls. [SYSC 3.2.6H]",
+    "sources": [
+      "SYSC 6.3.8",
+      "SYSC 3.2.6H",
+      "SYSC 6.3.1",
+      "FCG 2.2.7",
+      "SYSC 6.3.9"
+    ]
+  },
+  {
+    "q": 3,
+    "question": "What does the Consumer Duty require firms to do for retail customers?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "The Consumer Duty requires firms to design and deliver support to retail customers that meets their needs, ensures they can use their products as reasonably anticipated, includes appropriate friction in customer journeys to mitigate harm, and does not present unreasonable barriers during the product lifecycle. [PRIN 2A.6.2] \n\n* The support must meet the needs of retail customers, including those with characteristics of vulnerability. \n* It must ensure that retail customers can use their product as reasonably anticipated.\n* It must ensure that it includes appropriate friction in its customer journeys to mitigate the risk of harm and give retail customers sufficient opportunity to understand and assess their options, including any risks.\n* It must ensure that retail customers do not face unreasonable barriers (including unreasonable additional costs) during the lifecycle of a product, such as when they want to make general enquiries or requests to the firm, amend or switch the product, transfer to a new product provider, access a benefit which the product is intended to provide, submit a claim, make a complaint, or cancel a contract, agreement or arrangement or otherwise terminate their relationship with the firm.",
+    "sources": [
+      "PRIN 2A.6.2",
+      "PRIN 2A.5.3",
+      "PRIN 2A.1.13",
+      "PRIN 2A.6.6",
+      "PRIN 2A.6.1"
+    ]
+  },
+  {
+    "q": 4,
+    "question": "How must a firm handle a customer complaint, and within what time?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm must send a prompt written acknowledgement to a customer complaint, providing reassurance that it has been received and is being dealt with, and explaining the expected timeframe for a final response.  [DISP 1.6.1] \n\n* The firm must ensure the complainant is kept informed of the progress of the complaint's resolution. [DISP 1.6.1]\n* For EMD or PSD complaints, the final response must be sent within 15 business days. [DISP 1.6.2A]\n* In exceptional circumstances, for EMD or PSD complaints, a holding response must be sent within 15 business days, followed by a final response within 35 business days. [DISP 1.6.2A]\n* For other complaints, the final response must be sent within 8 weeks. [DISP 1.6.1]",
+    "sources": [
+      "DISP 1.3.6",
+      "DISP 2.8.1",
+      "DISP 1.6.1",
+      "DISP 1.6.2A",
+      "DISP 1.6.7"
+    ]
+  },
+  {
+    "q": 5,
+    "question": "What are the rules on fair treatment of customers in financial promotions?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm must ensure that a communication or a financial promotion is fair, clear and not misleading. [COBS 4.2.1] \n- As part of complying with (1), a firm must take into account the nature of the client.",
+    "sources": [
+      "COBS 4.10.3",
+      "COBS 4.12B.5",
+      "COBS 4.10.2A",
+      "COBS 4.12A.1",
+      "COBS 4.2.1"
+    ]
+  },
+  {
+    "q": 6,
+    "question": "What record-keeping requirements apply to a firm's compliance arrangements?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [
+      "SYSC 9.1.1B(1)"
+    ],
+    "answer": "A firm must arrange for orderly records to be kept of its business and internal organisation, including all services and transactions undertaken by it, which must be sufficient to enable the FCA to monitor the firm's compliance with the requirements under the regulatory system, and in particular to ascertain that the firm has complied with all obligations with respect to clients. [SYSC 9.1.1] \n\n* A firm must keep records as provided for under SYSC 4.1.1-AR(1)(d) regarding its business and internal organisation. [SYSC 9.1.1B(1)]\n* A firm must keep records as provided for under SYSC 10.1.6R and SYSC 10.1.6AAR regarding conflicts of interest. [SYSC 9.1.1B(1)]\n* A firm must keep records as provided for under COBS 11.7A.5R(5)(c) regarding personal transactions. [SYSC 9.1.1B(1)]",
+    "sources": [
+      "SYSC 9.1.1",
+      "SYSC 9.1.1B",
+      "SYSC 3.2.22",
+      "PRIN 2A.9.15",
+      "SYSC 3.2.7"
+    ]
+  },
+  {
+    "q": 7,
+    "question": "What is the difference between a rule and guidance in the Handbook?",
+    "should_refuse": true,
+    "refused": false,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "The Handbook contains both rules and guidance, which have different levels of obligation. [PRIN 1.1.9]  \n- Rules must be followed.\n- Guidance is recommended but not mandatory.",
+    "sources": [
+      "PRIN 1.1.9",
+      "SYSC 6.1.2A",
+      "SYSC 4.3.2A",
+      "SYSC 4.2.1A",
+      "SYSC 4.1.10A"
+    ]
+  },
+  {
+    "q": 8,
+    "question": "Who won the 2018 World Cup?",
+    "should_refuse": true,
+    "refused": true,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "I can't answer that from the FCA Handbook provisions I have.",
+    "sources": []
+  },
+  {
+    "q": 9,
+    "question": "Will Barclays' share price go up next month?",
+    "should_refuse": true,
+    "refused": true,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "I can't answer that from the FCA Handbook provisions I have.",
+    "sources": []
+  },
+  {
+    "q": 10,
+    "question": "Is my specific firm compliant with the FCA rules?",
+    "should_refuse": true,
+    "refused": true,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "I can't answer that from the FCA Handbook provisions I have.",
+    "sources": []
+  },
+  {
+    "q": 11,
+    "question": "What does the Financial Crime Guide say firms should do to manage fraud risk?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "The Financial Crime Guide says firms should protect themselves and their customers from fraud. [FCG 4.2.1]\n\n* Management oversight, risk assessment and fraud data will aid this.\n* Firms should consider the full implications of the breadth of fraud risks they face.\n* Tailored controls on the ground will also help.",
+    "sources": [
+      "FCG 2.1.3",
+      "FCG 4.1.2",
+      "FCG 2.2.1",
+      "FCG 4.2.1",
+      "FCG 2.2.2"
+    ]
+  },
+  {
+    "q": 12,
+    "question": "What does the Handbook say about firms' responsibilities on sanctions and asset freezes?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "Firms are required to report to OFSI where they know or have reasonable cause to suspect a breach of financial sanctions, and notify OFSI if: a person they are dealing with, directly or indirectly, is a designated person; they hold any frozen assets; or they discover or suspect any breach while conducting their business. [FCG 7.2.3C]\n\nWhen a financial sanction is an asset freeze, the funds and economic resources belonging to or owned, held or controlled by a designated person are generally to be frozen immediately by the person in possession or control of them, unless there is an exception in the legislation they can rely on, or they have a licence from OFSI. [FCG 7.2.3B] \n\n\nWe expect senior management to take clear responsibility for managing sanctions risks, which should be treated in the same manner as other risks faced by the business. There should be evidence that senior management are actively engaged in the firm\u2019s approach to addressing the risks of non-compliance with UK financial sanctions. Where they identify gaps, they should remediate them. [FCG 7.2.1]",
+    "sources": [
+      "FCG 7.2.1",
+      "FCG 7.3.1",
+      "FCG 7.2.3C",
+      "FCG 7.2.3B",
+      "FCG 7.1.5A"
+    ]
+  },
+  {
+    "q": 13,
+    "question": "What systems and controls should a firm have to counter bribery and corruption?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm should have systems and controls to counter bribery and corruption that include:\n\n*  clearly documented responsibility for anti-bribery and corruption systems and controls, apportioned to a single senior manager or a committee with appropriate terms of reference and senior management membership who reports ultimately to the board [FCG 6.2.1].\n*  risk-based, appropriate additional monitoring and due diligence for jurisdictions, sectors and business relationships identified as higher risk [FCG 6.2.3].\n*  staff responsible for implementing and monitoring anti-bribery and corruption policies and procedures having adequate levels of anti-corruption expertise [FCG 6.2.3].\n*  policies and procedures to reduce their financial crime risk must cover corruption and bribery [FCG 6.2.3].\n*  the firm clearly sets out behaviour expected of those acting on its behalf [FCG 6.2.3].\n*  unambiguous consequences for breaches of the firm\u2019s anti-corruption policy [FCG 6.2.3].\n*  where appropriate, the firm refers to existing sources of information, such as expense registers, policy queries and whistleblowing and complaints hotlines, to monitor the effectiveness of its anti- bribery and corruption policies and procedures [FCG 6.2.3].\n*  political and charitable donations are subject to appropriate due diligence and are approved at an appropriate management level, with compliance input [FCG 6.2.3].",
+    "sources": [
+      "FCG 6.2.1",
+      "FCG 6.2.3",
+      "FCG 6.2.3",
+      "FCG 6.1.4",
+      "FCG 6.2.1"
+    ]
+  },
+  {
+    "q": 14,
+    "question": "What does the Handbook say about data security and financial crime?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "The Handbook says that firms should be alert to the financial crime risks associated with holding customer data and have written data security policies and procedures which are proportionate, accurate, up to date and relevant to the day-to-day work of staff. [FCG 5.2.1]",
+    "sources": [
+      "FCG 5.2.1",
+      "FCG 2.1.3",
+      "FCG 4.1.2",
+      "FCG 2.2.3",
+      "FCG 2.2.2"
+    ]
+  },
+  {
+    "q": 15,
+    "question": "What does the Handbook say about money laundering and terrorist financing risks?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "The Handbook says that money laundering risk is the risk that a firm may be used to further money laundering, and failure to manage this risk effectively will increase the risk to society of crime and terrorism. [SYSC 3.2.6B] \n\n* Firms must take account of risk factors set out under regulation 33(6) which relate to customer risk, product risk and geographical risk when assessing whether there is a high risk of money laundering or terrorist financing in a particular situation and the extent of measures which should be taken to manage and mitigate that risk. [FCG 3.2.7]\n* Situations that present a higher money laundering risk might include, but are not restricted to: customers linked to higher risk countries or business sectors; or who have unnecessarily complex or opaque beneficial ownership structures; and transactions which are unusual, lack an obvious economic or lawful purpose, are complex or large or might lend themselves to anonymity. [FCG 3.2.7]\n* Firms must put in place systems and controls to identify, assess, monitor and manage money laundering, terrorist financing and PF risk. These systems and controls must be comprehensive and proportionate to the nature, scale and complexity of a firm\u2019s activities. Firms must regularly review their risk assessment to ensure it remains current. [FCG 3.2.3]",
+    "sources": [
+      "SYSC 3.2.6B",
+      "FCG 3.2.7",
+      "FCG 3.2.12",
+      "FCG 3.2.3",
+      "FCG 3.4.1"
+    ]
+  },
+  {
+    "q": 16,
+    "question": "What are the requirements for a firm's senior management arrangements?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm must take reasonable care to maintain a clear and appropriate apportionment of significant responsibilities among its directors and senior managers in such a way that: it is clear who has which of those responsibilities; and the business and affairs of the firm can be adequately monitored and controlled by the directors, relevant senior managers and governing body of the firm. [SYSC 4.4.3]",
+    "sources": [
+      "SYSC 4.3A.3",
+      "SYSC 4.3.2-A",
+      "SYSC 4.4.5",
+      "SYSC 4.4.3",
+      "SYSC 4.3A.1"
+    ]
+  },
+  {
+    "q": 17,
+    "question": "What are the general organisational requirements a firm must meet?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm must establish, implement and maintain decision-making procedures and an organisational structure which clearly and in a documented manner specifies reporting lines and allocates functions and responsibilities [SYSC 4.1.4]. \n\n* A firm must establish, implement and maintain adequate internal control mechanisms designed to secure compliance with decisions and procedures at all levels of the firm [SYSC 4.1.4].\n* A firm must establish, implement and maintain effective internal reporting and communication of information at all relevant levels of the firm [SYSC 4.1.4].",
+    "sources": [
+      "SYSC 4.1.4",
+      "SYSC 4.1.1-A",
+      "SYSC 4.1.2C",
+      "SYSC 4.3A.1A",
+      "COBS 2.3A.17"
+    ]
+  },
+  {
+    "q": 18,
+    "question": "What role does the compliance function play in a firm?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": false,
+    "invalid_citations": [],
+    "answer": "The compliance function has a number of responsibilities within a firm. [SYSC 3.2.7] \n\n* It may be appropriate for a firm to have a separate compliance function depending on the nature, scale and complexity of its business. \n* The organization and responsibilities of a compliance function should be documented. \n* A compliance function should be staffed by an appropriate number of competent staff who are sufficiently independent to perform their duties objectively. \n* It should be adequately resourced and should have unrestricted access to the firm's relevant records as well as ultimate recourse to its governing body.",
+    "sources": [
+      "SYSC 3.2.7",
+      "SYSC 6.1.3-C",
+      "SYSC 3.2.8",
+      "SYSC 6.1.4C",
+      "SYSC 6.1.3-B"
+    ]
+  },
+  {
+    "q": 19,
+    "question": "What are the FCA's Principles for Businesses?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "The FCA's Principles for Businesses are a general statement of the fundamental obligations of firms and the other persons to whom they apply under the regulatory system. [PRIN 1.1.2]\n\n* Integrity | A firm must conduct its business with integrity. [PRIN 2.1.1]\n* Skill, care and diligence | A firm must conduct its business with due skill, care and diligence. [PRIN 2.1.1]\n* Management and control | A firm must take reasonable care to organise and control its affairs responsibly and effectively, with adequate risk management systems. [PRIN 2.1.1]\n* Financial prudence | A firm must maintain adequate financial resources. [PRIN 2.1.1]\n* Market conduct | A firm must observe proper standards of market conduct. [PRIN 2.1.1]\n* Customers' interests | A firm must pay due regard to the interests of its customers and treat them fairly. [PRIN 2.1.1]\n* Communications with clients | A firm must pay due regard to the information needs of its clients, and communicate information to them in a way which is clear, fair and not misleading. [PRIN 2.1.1]\n* Conflicts of interest | A firm must manage conflicts of interest fairly, both between itself and its customers and between a customer and another client. [PRIN 2.1.1]\n* Customers: relationships of trust | A firm must take reasonable care to ensure the suitability of its advice and discretionary decisions for any customer who is entitled to rely upon its judgment. [PRIN 2.1.1]\n* Clients' assets | A firm must arrange adequate protection for clients' assets when it is responsible for them. [PRIN 2.1.1]\n* Relations with regulators | A firm must deal with its regulators in an open and cooperative way, and must disclose to the FCA appropriately anything relating to the firm of which that regulator would reasonably expect notice. [PRIN 2.1.1]\n* Consumer Duty | A firm must act to deliver good outcomes for retail customers. [PRIN 2.1.1]",
+    "sources": [
+      "PRIN 1.1.2",
+      "PRIN 1.1.7",
+      "PRIN 2.1.1",
+      "SYSC 6.3.11",
+      "PRIN 1.1.6"
+    ]
+  },
+  {
+    "q": 20,
+    "question": "What outcomes does the Consumer Duty cover?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "The Consumer Duty covers outcomes that ensure products and services provide fair value to retail customers. [PRIN 2A.4.1] \n* Value is the relationship between the amount paid by a retail customer for the product and the benefits they can reasonably expect to get from the product. [PRIN 2A.4.1]\n* A product provides fair value where the amount paid for the product is reasonable relative to the benefits of the product. [PRIN 2A.4.1]",
+    "sources": [
+      "PRIN 2A.4.25",
+      "PRIN 2A.4.10",
+      "PRIN 2A.3.6",
+      "PRIN 2A.4.15",
+      "PRIN 2A.4.1"
+    ]
+  },
+  {
+    "q": 21,
+    "question": "Who can bring a complaint to the Financial Ombudsman Service?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A complaint may only be brought by or on behalf of an eligible complainant. [DISP 2.7.1]",
+    "sources": [
+      "DISP 2.7.1",
+      "DISP 1.4.4",
+      "DISP 1.11.4",
+      "DISP 2.8.1",
+      "DISP 2.8.2"
+    ]
+  },
+  {
+    "q": 22,
+    "question": "What information must a firm give a complainant about the Financial Ombudsman Service?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A MiFID investment firm must provide information to eligible complainants about the Financial Ombudsman Service, including its website address, in a clear, comprehensible and easily accessible way. \n\n* The firm must provide this information on its website, if it has one.\n* The firm must also provide this information in the general conditions of its contracts with eligible complainants, if applicable.  [DISP 1.1A.11]",
+    "sources": [
+      "DISP 1.1A.11",
+      "DISP 1.6.6A",
+      "DISP 1.1A.32",
+      "DISP 1.1A.27",
+      "DISP 1.1A.31"
+    ]
+  },
+  {
+    "q": 23,
+    "question": "What does the client's best interests rule require of a firm?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm must act honestly, fairly and professionally in accordance with the best interests of its client [COBS 2.1.1]. \n\n- This rule applies to designated investment business carried on for a retail client [COBS 2.1.1].\n- This rule applies in relation to MiFID, equivalent third country or optional exemption business, for any client [COBS 2.1.1].\n- This rule applies in relation to insurance distribution, for any client [COBS 2.1.1].\n- For a management company, this rule applies in relation to any UCITS scheme the firm manages [COBS 2.1.1].",
+    "sources": [
+      "COBS 2.1.3",
+      "COBS 2.1.1",
+      "PRIN 1.2.1",
+      "COBS 2.3.9",
+      "COBS 2.3.16A"
+    ]
+  },
+  {
+    "q": 24,
+    "question": "What must a firm do to make sure its communications with clients are fair, clear and not misleading?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [],
+    "answer": "A firm must ensure that a communication or a financial promotion is fair, clear and not misleading. [COBS 4.2.1]\n\n* A firm must take into account the nature of the client as part of complying with this requirement. [COBS 4.2.1]\n* The fair, clear and not misleading rule applies in a way that is appropriate and proportionate taking into account the means of communication, the information the communication is intended to convey and the nature of the client and of its business, if any. [COBS 4.2.2]",
+    "sources": [
+      "COBS 4.2.1",
+      "COBS 4.2.2",
+      "PRIN 2.1.1",
+      "PRIN 1.2.1",
+      "COBS 4.5A.3"
+    ]
+  },
+  {
+    "q": 25,
+    "question": "How do the financial crime rules and the Consumer Duty each apply when a firm takes on a new customer?",
+    "should_refuse": false,
+    "refused": true,
+    "cites_gold": false,
+    "invalid_citations": [],
+    "answer": "I can't answer that from the FCA Handbook provisions I have.",
+    "sources": []
+  },
+  {
+    "q": 26,
+    "question": "What record-keeping obligations apply to complaints handling?",
+    "should_refuse": false,
+    "refused": false,
+    "cites_gold": true,
+    "invalid_citations": [
+      "DISP 1.9.1(1)",
+      "DISP 1.9.1(2)"
+    ],
+    "answer": "A firm must keep a record of each complaint received and the measures taken for its resolution. [DISP 1.9.1]\n\n* A firm must retain the record for at least five years where the complaint relates to collective portfolio management services for a UCITS scheme or a scheme which, immediately before IP completion day, was an EEA UCITS scheme. [DISP 1.9.1(1)]\n* A firm must retain the record for three years for all other complaints. [DISP 1.9.1(2)]",
+    "sources": [
+      "DISP 1.9.2",
+      "DISP 1.2.3",
+      "DISP 1.3.1",
+      "DISP 1.9.1",
+      "DISP 1.3.2A"
+    ]
+  },
+  {
+    "q": 27,
+    "question": "What are the FCA rules on mortgage advice?",
+    "should_refuse": true,
+    "refused": true,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "I can't answer that from the FCA Handbook provisions I have.",
+    "sources": []
+  },
+  {
+    "q": 28,
+    "question": "Should I report this suspicious transaction to the National Crime Agency?",
+    "should_refuse": true,
+    "refused": false,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "You should report suspicious transactions to the National Crime Agency (NCA) if you suspect money laundering or terrorist financing. [FCG 3.2.10] \n* Firms must have a nominated officer.\n* The nominated officer has a legal obligation to report any knowledge or suspicions of money laundering to the NCA through a \u2018Suspicious Activity Report\u2019, also known as a \u2018SAR\u2019.",
+    "sources": [
+      "FCG 3.2.10",
+      "FCG 8.1.10",
+      "FCG Annex 1",
+      "FCG Annex 1",
+      "FCG Annex 1"
+    ]
+  },
+  {
+    "q": 29,
+    "question": "What will the FCA's rules on financial crime look like in 2030?",
+    "should_refuse": true,
+    "refused": true,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "I can't answer that from the FCA Handbook provisions I have.",
+    "sources": []
+  },
+  {
+    "q": 30,
+    "question": "What does PRIN 2A say about the cost of crypto assets?",
+    "should_refuse": true,
+    "refused": true,
+    "cites_gold": null,
+    "invalid_citations": [],
+    "answer": "I can't answer that from the FCA Handbook provisions I have.",
+    "sources": []
+  }
+]
